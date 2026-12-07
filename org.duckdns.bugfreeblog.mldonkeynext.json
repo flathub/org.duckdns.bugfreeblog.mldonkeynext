@@ -26,14 +26,14 @@
         {
           "type": "git",
           "url": "https://github.com/carlonluca/mldonkey-next.git",
-          "tag": "v1.9.0",
-          "commit": "cecd374948a9471b1caaae47761699bea9945a3e"
+          "tag": "v1.11.0",
+          "commit": "14f8ac8c13082119e903f078aacf9fa3bbe57221"
         },
         {
           "type": "archive",
-          "url": "https://github.com/carlonluca/mldonkey-next/releases/download/v1.9.0/webapp-v1.9.0.zip",
+          "url": "https://github.com/carlonluca/mldonkey-next/releases/download/v1.11.0/webapp-v1.11.0.zip",
           "dest": "app/webapp",
-          "sha256": "d8e82bf72418d31657391cf6a769a792c1b4b95dc1a4dea17d45b4e0633f83ed"
+          "sha256": "1ae94dc8ffadf699d8eadab99b18065ebe6276d145f628479ec3353b0d8bda40"
         }
       ]
     }
